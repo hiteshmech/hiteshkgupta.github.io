@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hitesh Kumar Gupta | Profile</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; background:#f6f7fb; color:#111; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 28px; }
+    .card { background:#fff; border-radius:16px; padding:24px; box-shadow: 0 8px 22px rgba(0,0,0,.08); }
+    h1 { margin: 0 0 6px; font-size: 34px; }
+    .sub { margin: 0 0 18px; color:#555; }
+    .grid { display:grid; grid-template-columns: 1.2fr .8fr; gap:18px; }
+    @media(max-width: 860px){ .grid{ grid-template-columns: 1fr; } }
+    .pill { display:inline-block; padding:6px 10px; border-radius:999px; background:#eef2ff; margin:4px 6px 0 0; font-size: 13px; }
+    .sec { margin-top: 18px; }
+    .sec h2 { font-size: 18px; margin: 0 0 10px; }
+    .list { margin: 0; padding-left: 18px; line-height: 1.65; }
+    .muted { color:#555; }
+    .btns a{
+      display:inline-block; text-decoration:none; padding:10px 14px; border-radius:12px;
+      background:#111; color:#fff; margin-right:10px; margin-top:10px;
+    }
+    .btns a.secondary{ background:#e9e9ee; color:#111; }
+    .footer{ margin-top: 18px; text-align:center; color:#666; font-size: 13px; }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Hitesh Kumar Gupta</h1>
+      <p class="sub">Research Scholar • Mechanical Engineering • IIT Delhi</p>
+
+      <div class="grid">
+        <div>
+          <div class="sec">
+            <h2>About</h2>
+            <p class="muted">
+              I am a research scholar in the Mechanical Engineering Department at IIT Delhi, working on
+              thermal modeling and cryosurgery/cryoprobe-based applications.
+            </p>
+            <div>
+              <span class="pill">Thermal Modeling</span>
+              <span class="pill">Cryosurgery</span>
+              <span class="pill">COMSOL</span>
+              <span class="pill">Heat Transfer</span>
+            </div>
+          </div>
+
+          <div class="sec">
+            <h2>Education / Affiliation</h2>
+            <ul class="list">
+              <li>Mechanical Engineering Department, IIT Delhi</li>
+              <li>Research Scholar</li>
+            </ul>
+          </div>
+
+          <div class="sec">
+            <h2>Contact</h2>
+            <ul class="list">
+              <li><b>Address:</b> Block 3, Room No. 254, Mechanical Engineering Department, IIT Delhi, New Delhi – 110016</li>
+              <li><b>Email:</b> yourname@iitd.ac.in</li>
+              <li><b>LinkedIn:</b> linkedin.com/in/your-link</li>
+              <li><b>Google Scholar:</b> scholar.google.com/citations?user=YOURID</li>
+            </ul>
+
+            <div class="btns">
+              <a href="mailto:yourname@iitd.ac.in">Email Me</a>
+              <a class="secondary" href="#" onclick="alert('Add your CV PDF link here!')">Download CV</a>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="sec">
+            <h2>Highlights</h2>
+            <ul class="list">
+              <li>Research focus: cryosurgery thermal analysis and probe design</li>
+              <li>Conference presentations & publications (add your list)</li>
+              <li>Experimental + numerical work (add your key tools)</li>
+            </ul>
+          </div>
+
+          <div class="sec">
+            <h2>Publications</h2>
+            <p class="muted">Add 3–5 top publications here (title, venue, year).</p>
+            <ul class="list">
+              <li>Paper 1 — Journal/Conference, Year</li>
+              <li>Paper 2 — Journal/Conference, Year</li>
+              <li>Paper 3 — Journal/Conference, Year</li>
+            </ul>
+          </div>
+
+          <div class="sec">
+            <h2>Projects</h2>
+            <ul class="list">
+              <li>Cryosurgery modeling in COMSOL (LTNE / Pennes)</li>
+              <li>Multi-cryoprobe experimental setup in gel phantom</li>
+              <li>Add more…</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer">© <span id="y"></span> Hitesh Kumar Gupta</div>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
